@@ -1,0 +1,57 @@
+# Quartus II / Quartus Prime build & cache directories
+db/
+incremental_db/
+greybox_tmp/
+output_files/
+.qsys_edit/
+hc_output/
+qdb/
+synth_dumps/
+
+# FPGA binary bitstreams & project temporary files
+*.sof
+*.pof
+*.jic
+*.rbf
+*.ttf
+*.cdf
+*.dpf
+*.qws
+*.done
+*.jdi
+*.jditmp
+*.sld
+*.sft
+*.vo
+*.sdo
+*.smsg
+*.bak
+*.qpf.bak
+*.qsf.bak
+*.qar
+*.qarlog
+serv_req_info.txt
+c5_pin_model_dump.txt
+
+# ModelSim / Questa / Icarus Verilog compiled libraries & temporary files
+work/
+work_*/
+sim_work/
+*.wlf
+wlft*
+*.vvp
+modelsim.ini
+vsim.wlf
+*.flag
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Office & OS temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+.DS_Store
+Thumbs.db
+desktop.ini
