@@ -1,0 +1,481 @@
+$date
+	Sun Dec 20 23:29:49 2026
+$end
+$version
+	ModelSim Version 6.4a
+$end
+$timescale
+	1ps
+$end
+$scope module tb_controller $end
+$var reg 1 ! clk $end
+$var reg 1 " reset $end
+$var reg 1 # FlushE $end
+$var reg 1 $ ZeroE $end
+$var reg 32 % instrD [31:0] $end
+$var wire 1 & ImmSrcD [1] $end
+$var wire 1 ' ImmSrcD [0] $end
+$var wire 1 ( ResultSrcW [1] $end
+$var wire 1 ) ResultSrcW [0] $end
+$var wire 1 * PCSrcE $end
+$var wire 1 + ALUSrcE $end
+$var wire 1 , ResultSrcE0 $end
+$var wire 1 - MemWriteM $end
+$var wire 1 . RegWriteM $end
+$var wire 1 / RegWriteW $end
+$var wire 1 0 ALUControlE [2] $end
+$var wire 1 1 ALUControlE [1] $end
+$var wire 1 2 ALUControlE [0] $end
+$var integer 32 3 cycle $end
+$var integer 32 4 errors $end
+$var reg 40 5 nD [39:0] $end
+$var reg 40 6 nE [39:0] $end
+$var reg 40 7 nM [39:0] $end
+$var reg 40 8 nW [39:0] $end
+$scope module c $end
+$var wire 1 9 clk $end
+$var wire 1 : reset $end
+$var wire 1 ; opD [6] $end
+$var wire 1 < opD [5] $end
+$var wire 1 = opD [4] $end
+$var wire 1 > opD [3] $end
+$var wire 1 ? opD [2] $end
+$var wire 1 @ opD [1] $end
+$var wire 1 A opD [0] $end
+$var wire 1 B funct3D [2] $end
+$var wire 1 C funct3D [1] $end
+$var wire 1 D funct3D [0] $end
+$var wire 1 E funct7b5D $end
+$var wire 1 & ImmSrcD [1] $end
+$var wire 1 ' ImmSrcD [0] $end
+$var wire 1 F FlushE $end
+$var wire 1 G ZeroE $end
+$var wire 1 * PCSrcE $end
+$var wire 1 0 ALUControlE [2] $end
+$var wire 1 1 ALUControlE [1] $end
+$var wire 1 2 ALUControlE [0] $end
+$var wire 1 + ALUSrcE $end
+$var wire 1 , ResultSrcE0 $end
+$var wire 1 - MemWriteM $end
+$var wire 1 . RegWriteM $end
+$var wire 1 / RegWriteW $end
+$var wire 1 ( ResultSrcW [1] $end
+$var wire 1 ) ResultSrcW [0] $end
+$var wire 1 H RegWriteD $end
+$var wire 1 I RegWriteE $end
+$var wire 1 J ResultSrcD [1] $end
+$var wire 1 K ResultSrcD [0] $end
+$var wire 1 L ResultSrcE [1] $end
+$var wire 1 M ResultSrcE [0] $end
+$var wire 1 N ResultSrcM [1] $end
+$var wire 1 O ResultSrcM [0] $end
+$var wire 1 P MemWriteD $end
+$var wire 1 Q MemWriteE $end
+$var wire 1 R JumpD $end
+$var wire 1 S JumpE $end
+$var wire 1 T BranchD $end
+$var wire 1 U BranchE $end
+$var wire 1 V ALUOpD [1] $end
+$var wire 1 W ALUOpD [0] $end
+$var wire 1 X ALUControlD [2] $end
+$var wire 1 Y ALUControlD [1] $end
+$var wire 1 Z ALUControlD [0] $end
+$var wire 1 [ ALUSrcD $end
+$scope module md $end
+$var wire 1 ; op [6] $end
+$var wire 1 < op [5] $end
+$var wire 1 = op [4] $end
+$var wire 1 > op [3] $end
+$var wire 1 ? op [2] $end
+$var wire 1 @ op [1] $end
+$var wire 1 A op [0] $end
+$var wire 1 J ResultSrc [1] $end
+$var wire 1 K ResultSrc [0] $end
+$var wire 1 P MemWrite $end
+$var wire 1 T Branch $end
+$var wire 1 [ ALUSrc $end
+$var wire 1 H RegWrite $end
+$var wire 1 R Jump $end
+$var wire 1 & ImmSrc [1] $end
+$var wire 1 ' ImmSrc [0] $end
+$var wire 1 V ALUOp [1] $end
+$var wire 1 W ALUOp [0] $end
+$var reg 11 \ controls [10:0] $end
+$upscope $end
+$scope module ad $end
+$var wire 1 < opb5 $end
+$var wire 1 B funct3 [2] $end
+$var wire 1 C funct3 [1] $end
+$var wire 1 D funct3 [0] $end
+$var wire 1 E funct7b5 $end
+$var wire 1 V ALUOp [1] $end
+$var wire 1 W ALUOp [0] $end
+$var reg 3 ] ALUControl [2:0] $end
+$var wire 1 ^ RtypeSub $end
+$upscope $end
+$scope module controlregE $end
+$var parameter 32 _ WIDTH $end
+$var wire 1 9 clk $end
+$var wire 1 : reset $end
+$var wire 1 F clear $end
+$var wire 1 H d [9] $end
+$var wire 1 J d [8] $end
+$var wire 1 K d [7] $end
+$var wire 1 P d [6] $end
+$var wire 1 R d [5] $end
+$var wire 1 T d [4] $end
+$var wire 1 X d [3] $end
+$var wire 1 Y d [2] $end
+$var wire 1 Z d [1] $end
+$var wire 1 [ d [0] $end
+$var reg 10 ` q [9:0] $end
+$upscope $end
+$scope module controlregM $end
+$var parameter 32 a WIDTH $end
+$var wire 1 9 clk $end
+$var wire 1 : reset $end
+$var wire 1 I d [3] $end
+$var wire 1 L d [2] $end
+$var wire 1 M d [1] $end
+$var wire 1 Q d [0] $end
+$var reg 4 b q [3:0] $end
+$upscope $end
+$scope module controlregW $end
+$var parameter 32 c WIDTH $end
+$var wire 1 9 clk $end
+$var wire 1 : reset $end
+$var wire 1 . d [2] $end
+$var wire 1 N d [1] $end
+$var wire 1 O d [0] $end
+$var reg 3 d q [2:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b1010 _
+b100 a
+b11 c
+0!
+1"
+0#
+1$
+b10011 %
+b0 3
+b0 4
+b110111001101111011100000010000000100000 5
+b110001001110101011000100110001001101100 6
+b110001001110101011000100110001001101100 7
+b110001001110101011000100110001001101100 8
+b10010000100 \
+b0 ]
+b0 `
+b0 b
+b0 d
+0'
+0&
+0)
+0(
+0*
+0+
+0,
+0-
+0.
+0/
+02
+01
+00
+1H
+0I
+0K
+0J
+0M
+0L
+0O
+0N
+0P
+0Q
+0R
+0S
+0T
+0U
+0W
+1V
+0Z
+0Y
+0X
+1[
+0^
+1G
+0F
+0E
+0D
+0C
+0B
+1A
+1@
+0?
+0>
+1=
+0<
+0;
+1:
+09
+$end
+#5000
+1!
+19
+#10000
+0!
+09
+#12000
+0"
+0:
+#15000
+1!
+19
+b1000000001 `
+1+
+1I
+#20000
+0!
+b1 3
+b110111001101111011100000010000000100000 6
+b110000000000010000100000011 %
+b110110001110111001000000010000000100000 5
+09
+0=
+1C
+b101 ]
+b10010010000 \
+0V
+1K
+1Z
+1X
+b0 ]
+0Z
+0X
+#25000
+1!
+19
+b1010000001 `
+b1000 b
+1.
+1M
+1,
+#30000
+0!
+b10 3
+b110111001101111011100000010000000100000 7
+b110110001110111001000000010000000100000 6
+b100011100011010101000100011 %
+b111001101110111001000000010000000100000 5
+09
+1<
+b111000000 \
+0K
+1P
+1'
+0H
+#35000
+1!
+19
+b1000001 `
+b1010 b
+b100 d
+1/
+1O
+1Q
+0M
+0I
+0,
+#40000
+0!
+b11 3
+b110111001101111011100000010000000100000 8
+b110110001110111001000000010000000100000 7
+b111001101110111001000000010000000100000 6
+b1000000001000111000001110110011 %
+b111001101110101011000100010000000100000 5
+09
+1=
+1E
+0C
+b10000000100 \
+1^
+1V
+0P
+0[
+0'
+1H
+b1 ]
+1Z
+#45000
+1!
+19
+b1000000010 `
+b1 b
+b101 d
+1)
+1-
+0O
+0.
+0+
+12
+0Q
+1I
+#50000
+0!
+b100 3
+b110110001110111001000000010000000100000 8
+b111001101110111001000000010000000100000 7
+b111001101110101011000100010000000100000 6
+b100000010001100011 %
+b110001001100101011100010010000000100000 5
+09
+0=
+1;
+0E
+b1000001010 \
+0^
+1W
+0V
+1T
+1&
+0H
+#55000
+1!
+19
+b10010 `
+b1000 b
+b0 d
+0)
+0/
+0-
+1.
+1U
+0I
+1*
+#60000
+0!
+b101 3
+b111001101110111001000000010000000100000 8
+b111001101110101011000100010000000100000 7
+b110001001100101011100010010000000100000 6
+b100000000000000111101111 %
+b110101001100001011011000010000000100000 5
+09
+1?
+1>
+b11100100001 \
+1R
+0W
+0T
+1J
+1'
+1H
+b0 ]
+0Z
+#65000
+1!
+19
+b1100100000 `
+b0 b
+b100 d
+1/
+0.
+02
+0U
+1S
+1L
+1I
+#70000
+0!
+b110 3
+b111001101110101011000100010000000100000 8
+b110001001100101011100010010000000100000 7
+b110101001100001011011000010000000100000 6
+b10011 %
+b110111001101111011100000010000000100000 5
+09
+0?
+0>
+1=
+0<
+0;
+b10010000100 \
+0R
+1V
+0J
+1[
+0'
+0&
+#75000
+1!
+19
+b1000000001 `
+b1100 b
+b0 d
+0/
+1N
+1.
+1+
+0S
+0L
+0*
+#80000
+0!
+b111 3
+b110001001100101011100010010000000100000 8
+b110101001100001011011000010000000100000 7
+b110111001101111011100000010000000100000 6
+09
+#85000
+1!
+19
+b1000 b
+b110 d
+1(
+1/
+0N
+#90000
+0!
+b1000 3
+b110101001100001011011000010000000100000 8
+b110111001101111011100000010000000100000 7
+09
+#95000
+1!
+19
+b100 d
+0(
+#100000
+0!
+b100000000000000111101111 %
+1#
+09
+1F
+1?
+1>
+0=
+1<
+1;
+b11100100001 \
+1R
+0V
+1J
+0[
+1'
+1&
+#105000
+1!
+19
+b0 `
+0+
+0I
+#110000
+0!
+0#
+09
+0F

@@ -1,0 +1,3 @@
+6.4a
+PASS sim/riscvtest_fwd : 16 events checked, last one in cycle 26
+   Time: 300 ns  Iteration: 0  Instance: /tb_top

@@ -1,0 +1,3 @@
+6.4a
+PASS sim/ext_t3_branch : 18 events checked, last one in cycle 50
+   Time: 540 ns  Iteration: 0  Instance: /tb_top

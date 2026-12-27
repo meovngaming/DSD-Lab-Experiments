@@ -1,0 +1,15 @@
+6.4a
+ERROR cycle 12: got   x5 <- 0000002f
+                 expected x5 <- 0000000e in cycle 13
+ERROR cycle 13: got   x6 <- 00000009
+                 expected x6 <- 00000009 in cycle 14
+ERROR cycle 14: got   x7 <- ffffffdb
+                 expected x7 <- fffffffe in cycle 16
+ERROR cycle 15: got   x8 <- 00000007
+                 expected x8 <- 00000007 in cycle 17
+ERROR cycle 15: got   M[48] <- 00000028
+                 expected M[48] <- 00000007 in cycle 18
+ERROR cycle 17: got   x9 <- 00000028
+                 expected x9 <- 00000007 in cycle 20
+FAIL sim/t2_lwstall : 6 errors, 9 of 13 writes and 4 of 6 stores seen
+   Time: 180 ns  Iteration: 0  Instance: /tb_top

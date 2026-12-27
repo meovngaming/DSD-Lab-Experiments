@@ -1,0 +1,3 @@
+6.4a
+PASS sim/ext_t4_bne : 25 events checked, last one in cycle 60
+   Time: 640 ns  Iteration: 0  Instance: /tb_top
