@@ -1,0 +1,26 @@
+# ** Note: (vsim-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# vsim -c -do "run -all; quit" work.tb_pc_inc 
+# Start time: 09:51:18 on Nov 16,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Note: (vopt-220) 'C:/altera_lite/25.1std/questa_fse/win64/../modelsim.ini' is used as the ini file.
+# //  Questa Altera Starter FPGA Edition-64
+# //  Version 2025.2 win64 May 31 2025
+# //
+# // Unpublished work. Copyright 2025 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.tb_pc_inc(fast)
+# run -all
+# pc_inc: final pc = 00000060, 0 errors -> PASS
+# ** Note: $finish    : tb/tb_pc_inc.v(28)
+#    Time: 350 ns  Iteration: 1  Instance: /tb_pc_inc
+# End time: 09:51:19 on Nov 16,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
