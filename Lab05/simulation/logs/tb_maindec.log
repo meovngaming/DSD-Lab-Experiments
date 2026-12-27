@@ -1,0 +1,17 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_maindec} -c tb_maindec 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_maindec.tb_maindec
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_maindec.maindec
+# run -all 
+# op=000000 -> 110000010  expected 110000010     ok
+# op=100011 -> 101001000  expected 101001000     ok
+# op=101011 -> 001010000  expected 0x101x000     ok
+# op=000100 -> 000100001  expected 0x010x001     ok
+# op=001000 -> 101000000  expected 101000000     ok
+# op=000010 -> 000000100  expected 0xxx0x1xx     ok
+# maindec: 0 errors -> PASS
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_maindec.v(32)
+#    Time: 6 ns  Iteration: 0  Instance: /tb_maindec

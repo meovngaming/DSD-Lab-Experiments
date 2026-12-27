@@ -1,0 +1,17 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_signext} -c tb_signext 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_signext.tb_signext
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_signext.signext
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_signext.sl2
+# run -all 
+# imm=0005  signext=00000005  sl2=00000014         ok
+# imm=7fff  signext=00007fff  sl2=0001fffc         ok
+# imm=fff7  signext=fffffff7  sl2=ffffffdc         ok
+# imm=8000  signext=ffff8000  sl2=fffe0000         ok
+# imm=0001  signext=00000001  sl2=00000004         ok
+# signext/sl2: 0 errors -> PASS
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_signext.v(25)
+#    Time: 5 ns  Iteration: 0  Instance: /tb_signext

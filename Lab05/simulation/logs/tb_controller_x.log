@@ -1,0 +1,24 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_controller_x} -c tb_controller_x 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_controller_x.tb_controller_x
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_controller_x.controller
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_controller_x.maindec
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_controller_x.aludec
+# run -all 
+# add   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# slt   zero=0 -> RegW=1 RegDst=1 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=111         ok
+# addi  zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# lw    zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=1 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# sw    zero=0 -> RegW=0 RegDst=0 ALUSrc=1 MemW=1 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# beq   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=110         ok
+# beq   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=1 ALUCtl=110         ok
+# bne   zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=1 ALUCtl=110         ok
+# bne   zero=1 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=0 ZeroExt=0 PCSrc=0 ALUCtl=110         ok
+# ori   zero=0 -> RegW=1 RegDst=0 ALUSrc=1 MemW=0 MemtoReg=0 Jump=0 ZeroExt=1 PCSrc=0 ALUCtl=001         ok
+# j     zero=0 -> RegW=0 RegDst=0 ALUSrc=0 MemW=0 MemtoReg=0 Jump=1 ZeroExt=0 PCSrc=0 ALUCtl=010         ok
+# controller (Exp. 6): 11 rows, 0 errors -> PASS
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_controller_x.v(42)
+#    Time: 11 ns  Iteration: 0  Instance: /tb_controller_x

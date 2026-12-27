@@ -1,0 +1,37 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6} -c -GPROG=\"lab6_prog1\" tb_top 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.tb_top
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.top
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.mips
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.controller
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.maindec
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.aludec
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.datapath
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.flopenr
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.adder
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.regfile
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.mux2
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.signext
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.alu
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.sl2
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.imem
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_base_lab6.dmem
+# run -all 
+# ERROR cycle 7 pc=0000001c: regwrite (must be 0) = 0000000X, expected 00000000
+# ERROR cycle 7 pc=0000001c: memwrite = 0000000X, expected 00000000
+# ERROR cycle 8 pc=00000020: pc = 0XX000XX, expected 00000020
+# ERROR cycle 8 pc=00000020: instr = xxxxxxxx, expected 201e0010
+# ERROR cycle 8 pc=00000020: regwrite = 0000000X, expected 00000001
+# ERROR cycle 8 pc=00000020: write register = 000000Xx, expected 0000001e
+# ERROR cycle 8 pc=00000020: write value = 000000XX, expected 00000010
+# ERROR cycle 8 pc=00000020: memwrite = 0000000X, expected 00000000
+# ERROR cycle 9 pc=00000024: pc = xxxxxxxx, expected 00000024
+# ERROR cycle 9 pc=00000024: instr = xxxxxxxx, expected 12b40001
+# ERROR cycle 9 pc=00000024: regwrite (must be 0) = 0000000X, expected 00000000
+# ERROR cycle 9 pc=00000024: memwrite = 0000000X, expected 00000000
+# too many errors - stopped
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_top.v(66)
+#    Time: 115 ns  Iteration: 0  Instance: /tb_top

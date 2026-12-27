@@ -1,0 +1,33 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem} -c -GPROG=\"prog_c_mem\" tb_top 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.tb_top
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.top
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.mips
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.controller
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.maindec
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.aludec
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.datapath
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.flopenr
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.adder
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.regfile
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.mux2
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.signext
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.alu
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.sl2
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.imem
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_top_prog_c_mem.dmem
+# run -all 
+# prog_c_mem: 11 instructions checked, 0 errors -> PASS
+# registers at the end (non-zero):
+#   $8 = 00000070
+#   $16 = 00000021
+#   $17 = 00000021
+#   $18 = 00000063
+#   $19 = 00000021
+#   $20 = 00000063
+#   $21 = 00000084
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_top.v(47)
+#    Time: 135 ns  Iteration: 0  Instance: /tb_top

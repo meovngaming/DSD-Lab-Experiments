@@ -1,0 +1,12 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_regfile} -c tb_regfile 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_regfile.tb_regfile
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_regfile.regfile
+# run -all 
+# $0 = 00000000   $31 = 1f1f1f1f
+# regfile: 0 errors -> PASS
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_regfile.v(33)
+#    Time: 358 ns  Iteration: 0  Instance: /tb_regfile

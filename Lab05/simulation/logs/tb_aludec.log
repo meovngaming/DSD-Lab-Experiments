@@ -1,0 +1,18 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_aludec} -c tb_aludec 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_aludec.tb_aludec
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_aludec.aludec
+# run -all 
+# ok  aluop=00 funct=xxxxxx -> alucontrol=010
+# ok  aluop=01 funct=xxxxxx -> alucontrol=110
+# ok  aluop=10 funct=100000 -> alucontrol=010
+# ok  aluop=10 funct=100010 -> alucontrol=110
+# ok  aluop=10 funct=100100 -> alucontrol=000
+# ok  aluop=10 funct=100101 -> alucontrol=001
+# ok  aluop=10 funct=101010 -> alucontrol=111
+# aludec: 0 errors -> PASS
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_aludec.v(28)
+#    Time: 7 ns  Iteration: 0  Instance: /tb_aludec

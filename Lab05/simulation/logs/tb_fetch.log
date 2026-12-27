@@ -1,0 +1,24 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_fetch} -c tb_fetch 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_fetch.tb_fetch
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_fetch.fetch
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_fetch.flopenr
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_fetch.adder
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_fetch.imem
+# run -all 
+# cycle  reset  pc        instr
+#   0      1    00000000  20020005
+#   1      1    00000000  20020005
+#   2      0    00000000  20020005
+#   3      0    00000004  2003000c
+#   4      0    00000008  2067fff7
+#   5      0    0000000c  00e22025
+#   6      0    00000010  00642824
+#   7      0    00000014  00a42820
+#   8      0    00000018  10a7000a
+#   9      0    0000001c  0064202a
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_fetch.v(18)
+#    Time: 95 ns  Iteration: 0  Instance: /tb_fetch

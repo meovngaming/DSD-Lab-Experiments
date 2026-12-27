@@ -1,0 +1,19 @@
+Reading C:/altera/90/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 6.4a
+
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_flopenr} -c tb_flopenr 
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_flopenr.tb_flopenr
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_flopenr.flopr
+# Loading c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB5\lab8\sim\out\work_tb_flopenr.flopenr
+# run -all 
+# 12000 q=00000000  qe=00000000  ok
+# 22000 q=00000004  qe=00000004  ok
+# 25000 q=00000004  qe=00000004  ok
+# 32000 q=00000044  qe=00000044  ok
+# 42000 q=00000088  qe=00000044  ok
+# 52000 q=00000088  qe=00000088  ok
+# 53000 q=00000000  qe=00000000  ok
+# flopr/flopenr: 0 errors -> PASS
+# ** Note: $finish    : c:/Users/Admin/Documents/Homework/DSD_Laboratory/LAB5/lab8/tb/tb_flopenr.v(27)
+#    Time: 53 ns  Iteration: 0  Instance: /tb_flopenr
