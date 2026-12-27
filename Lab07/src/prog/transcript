@@ -1,0 +1,5 @@
+# vsim -do {run -all; quit -f} -lib {c:\Users\Admin\Documents\Homework\DSD_Laboratory\LAB7\DSD_Lab_Pipelined_MIPS_code\sim\work_l11b} -c -quiet testbench 
+# run -all 
+# Simulation succeeded (cycle 22)
+# ** Note: $finish    : ../tb/testbench.v(23)
+#    Time: 245 ns  Iteration: 0  Instance: /testbench
